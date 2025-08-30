@@ -1,0 +1,226 @@
+// компоненты
+
+// кнопка
+
+.button__wrapper {
+  padding: 28px 0 20px 0;
+  --btn-border: #e6e6e6;
+  --btn-bg: #ff4e50;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  @include tablet-s {
+    padding-top: 40px;
+  }
+
+  .button {
+    font-family: "Roboto-Regular";
+    border-radius: 12px;
+    padding: 12px 20px;
+    line-height: var(--lh24px);
+    text-decoration: none;
+    background-color: var(--btn-bg);
+    color: var(--white-color);
+    font-size: var(--fz16);
+    text-align: center;
+    width: fit-content;
+    transition: all 0.2s ease-in-out;
+    width: 100%;
+
+    @include tablet-s {
+      padding: 20px 32px;
+      width: auto;
+    }
+
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+
+  .button.button--black {
+    background-color: var(--black-color);
+    color: var(--white-color);
+  }
+
+  .button.button--white {
+    outline: 1px solid var(--btn-border);
+    background-color: var(--white-color);
+    color: var(--black-color);
+  }
+}
+
+// плашка промокода
+
+.promocode__wrapper {
+  padding: 28px 0 20px 0;
+  --btn-border: #e6e6e6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  @include tablet-s {
+    padding-top: 40px;
+  }
+
+  #promocode {
+    font-family: "Roboto-Medium";
+    text-transform: uppercase;
+    border-radius: 12px;
+    padding: 12px 20px;
+    line-height: var(--lh24px);
+    background-color: var(--white-color);
+    color: var(--black);
+    font-size: var(--fz16);
+    text-align: center;
+    width: fit-content;
+    outline: 1px dashed var(--black-color);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+
+    @include tablet-s {
+      padding: 20px 32px;
+    }
+  }
+}
+
+// тайтл для блоков
+
+.block-title {
+  text-align: center;
+  .title {
+    font-family: "Montserrat-SemiBold";
+    font-size: var(--fz28-46);
+    line-height: var(--lh36-58);
+  }
+
+  .subtitle {
+    padding-top: 12px;
+    font-family: "Roboto-Regular";
+    font-size: var(--fz16);
+    line-height: var(--lh24px);
+    max-width: 740px;
+    margin: 0 auto;
+
+    @include tablet-s {
+      padding-top: 20px;
+    }
+  }
+}
+
+// просто обертка которая дает бордер радиус
+
+.wrapper {
+  padding: 20px;
+
+  @include tablet-s {
+    padding: 32px;
+  }
+}
+
+// если текст нужно сделать красным, выделить кусок текста обернуть его в span
+// пример: <span class="red-text">Lorem, ipsum dolor.</span>
+.red-text {
+  color: #ff4e50;
+}
+
+// плюсик аккордеона
+
+.plus-wrapper {
+  --pluswrap-active-col: #eaecee;
+  --plus-active-col: #5a6e85;
+  background-color: var(--black-color);
+  border-radius: 100%;
+  max-width: 24px;
+  max-height: 24px;
+  min-width: 24px;
+  min-height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  @include tablet-s {
+    max-width: 32px;
+    max-height: 32px;
+    min-width: 32px;
+    min-height: 32px;
+  }
+
+  .plus {
+    width: 8px;
+    height: 8px;
+    background-color: var(--white-color);
+
+    clip-path: polygon(
+      10% 0,
+      0 10%,
+      40% 50%,
+      0 90%,
+      10% 100%,
+      50% 60%,
+      90% 100%,
+      100% 90%,
+      60% 50%,
+      100% 10%,
+      90% 0,
+      50% 40%
+    );
+    transform: rotate(45deg);
+
+    @include tablet-s {
+      width: 10px;
+      height: 10px;
+    }
+  }
+  transition: all 0.2s ease-in-out;
+}
+
+// стили аннотации
+
+.click {
+  cursor: pointer;
+}
+
+.positionr {
+  position: relative;
+}
+.annotation-area {
+  display: none;
+  position: absolute;
+  max-width: 300px;
+  background-color: var(--secondary-color);
+  border: 1px solid var(--gray-text);
+  padding: 10px;
+  top: -100px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 10px 2px rgba(34, 60, 80, 0.2);
+
+  h5 {
+    font-family: "Montserrat-SemiBold";
+    font-size: var(--fz18-22);
+    line-height: var(--lh28-32);
+  }
+
+  p {
+    font-size: var(--fz14);
+    line-height: var(--lh24);
+  }
+
+  @include tablet-s {
+    top: -65px;
+  }
+}
+
+.annotation-area.show {
+  display: block;
+}
+
+.violet {
+  color: var(--violet-color);
+}
+.green {
+  color: var(--green-color);
+}

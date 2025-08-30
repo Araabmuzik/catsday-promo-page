@@ -1,0 +1,23 @@
+@keyframes blink-open {
+  0%,
+  85% {
+    opacity: 1;
+  }
+
+  86%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes blink-closed {
+  0%,
+  85% {
+    opacity: 0;
+  }
+
+  86%,
+  100% {
+    opacity: 1;
+  }
+}

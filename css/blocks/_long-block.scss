@@ -1,0 +1,142 @@
+// лонг-блок
+
+.long-block {
+  background: url(../img/bg.webp) var(--black-color) no-repeat;
+  background-size: cover;
+
+  .long-block__title {
+    color: var(--white-color);
+
+    @include tablet-s {
+      text-align: left;
+    }
+
+    .title {
+      font-family: "Montserrat-ExtraBold";
+    }
+
+    .subtitle {
+      @include tablet-s {
+        margin-left: 0;
+      }
+    }
+  }
+  .long-block__wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding-top: 40px;
+
+    @include tablet-s {
+      gap: 52px;
+      padding-top: 52px;
+    }
+
+    .long-block__row {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+
+      @include tablet-s {
+        gap: 32px;
+      }
+
+      .long-block__item {
+        display: flex;
+        flex-direction: column;
+        border-radius: 20px;
+        background-color: var(--white-color);
+        padding: 20px;
+        overflow: hidden;
+
+        @include tablet-l {
+          flex-direction: row;
+          justify-content: space-between;
+          gap: 90px;
+          padding: 0;
+
+          // &:nth-child(odd) {
+          //   flex-direction: row-reverse;
+          //   .long-block__item-text {
+          //     @include tablet-s {
+          //       padding-left: 0;
+          //       padding-right: 90px;
+          //     }
+          //   }
+          // }
+        }
+
+        @include tablet-s {
+          padding-right: 90px;
+          padding-left: 90px;
+        }
+
+        .long-block__item-text {
+          img {
+            display: inline-block;
+            margin-bottom: 21px;
+            width: 69px;
+            height: 53px;
+
+            @include tablet-s {
+              width: 91px;
+              height: 79px;
+            }
+          }
+          @include tablet-s {
+            max-width: 590px;
+          }
+
+          @include tablet-l {
+            padding-top: 60px;
+            padding-bottom: 60px;
+          }
+
+          .long-block__item-title {
+            font-family: "Montserrat-ExtraBold";
+            font-size: var(--fz22-40);
+            line-height: var(--lh28-48);
+            margin-bottom: 12px;
+          }
+
+          .long-block__item-subtitle {
+            font-family: "Roboto-Regular";
+            font-size: var(--fz14-16);
+            line-height: var(--lh20-24);
+          }
+
+          .button__wrapper {
+            justify-content: flex-start;
+
+            #button {
+              background-color: var(--white-color);
+              color: var(--black);
+            }
+          }
+        }
+
+        .long-block__item-image {
+          display: flex;
+          justify-content: center;
+
+          @include tablet-s {
+            // padding-top: 20px;
+            // padding-bottom: 20px;
+          }
+
+          img {
+            display: block;
+            margin-bottom: -60px;
+            width: 100%;
+            max-width: 590px;
+
+            @include tablet-s {
+              // min-width: 280px;
+              margin-bottom: 0;
+            }
+          }
+        }
+      }
+    }
+  }
+}

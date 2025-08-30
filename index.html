@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="./favicon/favicon-96x96.png"
+      sizes="96x96"
+    />
+    <link rel="icon" type="image/svg+xml" href="./favicon/favicon.svg" />
+    <link rel="shortcut icon" href="./favicon/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./favicon/apple-touch-icon.png"
+    />
+    <link rel="stylesheet" href="./css/main.css" />
+    <title>Внимание! страничка с&nbsp;котиками</title>
+  </head>
+  <body>
+    <!-- хедер -->
+
+    <header class="header">
+      <div class="container">
+        <div class="header__wrapper">
+          <a href="" target="_blank"
+            ><svg
+              width="111"
+              height="22"
+              viewBox="0 0 111 22"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M31.977 15.6869C29.2412 15.6869 27.0134 13.4229 27.0134 10.5927C27.0134 7.76261 29.2021 5.45809 31.9379 5.45809C34.6737 5.45809 36.9014 7.72218 36.9014 10.5523C36.9014 13.3824 34.6737 15.6869 31.977 15.6869ZM31.977 0C26.349 0 21.7373 4.73034 21.7373 10.5523C21.7373 16.3743 26.2709 21.1046 31.8988 21.145C34.9082 21.145 37.8003 19.7704 39.7154 17.385C39.051 18.6788 38.0739 19.7704 36.9405 20.4577V20.9833H42.0994V10.5119C42.0994 4.73034 37.5658 0.0404303 31.977 0ZM80.9478 15.8082H74.2256V12.3717H80.8306C81.6513 12.3717 82.6284 13.1803 82.6284 14.0697C82.5893 14.7571 82.0812 15.8082 80.9478 15.8082ZM74.2256 5.37723H79.8535C80.4788 5.37723 81.4559 6.02411 81.4559 7.0753C81.4559 7.92434 80.7915 8.8138 79.6581 8.8138H74.1865L74.2256 5.37723ZM85.5205 9.94585C86.7321 8.0052 86.8494 5.37723 85.755 3.43657C84.6216 1.45549 82.5893 0.242582 80.3616 0.202151H69.0666V20.9833H81.6904C85.6378 20.9833 87.8655 17.5872 87.8655 14.7571C87.8655 12.0078 86.3413 10.6332 85.5205 9.94585ZM63.9468 7.84347C65.6273 12.5738 65.7446 16.8594 65.7446 20.9833H60.5075C60.5075 17.668 60.3902 14.6358 59.7258 11.8865C58.8269 8.20735 57.1464 5.53895 55.583 5.53895C54.0197 5.53895 52.3392 8.20735 51.4403 11.8865C50.7758 14.6358 50.6586 17.5872 50.6586 20.9833H45.4215C45.4215 17.2637 45.4997 12.5738 47.2193 7.84347C48.7826 3.43657 51.7529 0 55.6221 0C59.4913 0 62.3835 3.43657 63.9468 7.84347ZM14.5069 0.202151H19.744V2.38539C19.744 5.57938 18.3761 8.57122 15.953 10.5927C18.337 12.6142 19.744 15.6061 19.744 18.8001V20.9833H14.5069V18.2341C14.5069 15.4039 12.2792 13.1398 9.58247 13.1398C6.84667 13.1398 4.65803 15.4444 4.65803 18.2341V20.9833H-0.618164V18.8001C-0.618164 15.6061 0.749737 12.6142 3.17288 10.5927C0.78882 8.57122 -0.618164 5.57938 -0.618164 2.38539V0.202151H4.61894V2.95141C4.61894 5.78153 6.84667 8.04563 9.54339 8.04563C12.2792 8.04563 14.4678 5.7411 14.4678 2.95141L14.5069 0.202151ZM100.02 15.6869C97.2845 15.6869 95.0568 13.4229 95.0568 10.5927C95.0568 7.76261 97.2454 5.45809 99.9812 5.45809C102.717 5.45809 104.945 7.72218 104.945 10.5523C104.945 13.3824 102.717 15.6869 100.02 15.6869ZM110.182 10.5119C110.143 4.68991 105.57 -3.91598e-08 99.9421 0.0404302C94.3142 0.0808605 89.7806 4.8112 89.8197 10.6332C89.8587 16.4551 94.4314 21.145 100.059 21.1046C103.069 21.1046 105.883 19.6895 107.798 17.3446C107.133 18.6384 106.156 19.73 105.023 20.4173V20.9429H110.182V10.5119Z"
+                fill="black"
+              /></svg
+          ></a>
+
+          <div class="header__phone">
+            <a href="tel:+78001007772">8-800-100-77-72</a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <!-- дефолтный баннер с картинкой справа -->
+
+      <section class="banner banner--float">
+        <div class="container">
+          <div class="banner__wrapper wrapper">
+            <div class="banner__title block-title">
+              <p class="title">
+                <span class="violet"
+                  >Внимание! <br />
+                  Страничка </span
+                ><span class="green">с&nbsp;котиками</span>
+              </p>
+              <p class="subtitle">
+                Разбираемся, чем они отличаются от&nbsp;нас, и&nbsp;дарим
+                промокод на покупку для ваших любимых хвостиков
+              </p>
+              <!-- <div class="button__wrapper">
+                <a href="" class="button">Lorem.</a>
+              </div> -->
+            </div>
+
+            <div class="banner__image">
+              <img class="static" src="./img/banner.webp" alt="" />
+              <div class="absolute absolute--top">
+                <div class="blinking-eyes">
+                  <img class="eye opened eye1" src="./img/eye.png" alt="" />
+                  <img class="eye closed eye1" src="./img/closed.png" alt="" />
+                </div>
+              </div>
+              <div class="absolute absolute--middle">
+                <div class="blinking-eyes">
+                  <img class="eye opened eye2" src="./img/eye.png" alt="" />
+                  <img class="eye closed eye2" src="./img/closed.png" alt="" />
+                </div>
+              </div>
+              <div class="absolute absolute--right">
+                <div class="blinking-eyes">
+                  <img class="eye opened eye3" src="./img/eye.png" alt="" />
+                  <img class="eye closed eye3" src="./img/closed.png" alt="" />
+                </div>
+              </div>
+              <div class="absolute absolute--left">
+                <div class="blinking-eyes">
+                  <img class="eye opened eye4" src="./img/eye.png" alt="" />
+                  <img class="eye closed eye4" src="./img/closed.png" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- лонг блок с промокодом -->
+
+      <section class="mono-block">
+        <div class="container">
+          <div class="mono-block__wrapper wrapper">
+            <div class="mono-block__group">
+              <p class="mono-block__title">
+                Дарим&nbsp;<span class="violet">+10%&nbsp;кэшбэка</span>
+                (до&nbsp;500&nbsp;баллов) до&nbsp;<span class="d1"></span>
+              </p>
+              <p class="mono-block__subtitle">
+                на&nbsp;одну онлайн-покупку в&nbsp;зоомагазине &laquo;Четыре
+                лапы&raquo; по&nbsp;промокоду:
+              </p>
+
+              <div class="mono-block__button-area">
+                <!-- тут можно поменять промокод на кнопку -->
+                <div class="promocode__wrapper">
+                  <div id="promocode">
+                    <svg
+                      width="20"
+                      height="22"
+                      viewBox="0 0 20 22"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <rect
+                        x="4.60156"
+                        y="2"
+                        width="12.4"
+                        height="14"
+                        rx="3"
+                        stroke="black"
+                        stroke-width="2"
+                      />
+                      <rect
+                        x="1"
+                        y="6.5"
+                        width="12.4"
+                        height="14"
+                        rx="3"
+                        fill="white"
+                        stroke="black"
+                        stroke-width="2"
+                      /></svg
+                    ><span id="promoText" class="d2">dda</span>
+                  </div>
+                  <div class="notification" style="display: none"></div>
+                </div>
+                <!-- сменить оба класса на button -->
+              </div>
+
+              <div class="mono-block__footnote">
+                До <span class="d3"></span> включительно оплатите покупку своими
+                или заёмными средствами по&nbsp;карте &laquo;Халва&raquo;
+                в&nbsp;интернет-магазине &laquo;Четыре лапы&raquo;, активируйте
+                промокод в&nbsp;мобильном приложении или личном кабинете банка
+                и&nbsp;примените его к&nbsp;покупке. Инструкция:
+                <a
+                  href="https://go.halvacard.ru/email/2024/instruction_cashback/"
+                  target="_blank"
+                  >&laquo;Как применить промокод&raquo;.</a
+                >
+              </div>
+            </div>
+            <div class="mono-block__image">
+              <img src="./img/mono-block.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- лонг блок -->
+
+      <section class="long-block">
+        <div class="container">
+          <div class="long-block__title block-title">
+            <p class="title">
+              <span class="green">Почему коты</span> <br />
+              <span class="violet">не&nbsp;такие, как&nbsp;мы?</span>
+            </p>
+            <p class="subtitle">
+              В&nbsp;честь Всемирного дня кошек объясняем на&nbsp;мемах, что
+              у&nbsp;них в&nbsp;голове
+            </p>
+          </div>
+          <div class="long-block__wrapper">
+            <div class="long-block__row">
+              <div class="long-block__item">
+                <div class="long-block__item-text">
+                  <img src="./img/labels/label1.png" alt="" />
+                  <p class="long-block__item-title">
+                    У&nbsp;кота <br />
+                    <span class="violet">другие рецепторы</span>
+                  </p>
+                  <p class="long-block__item-subtitle">
+                    Кот совсем не&nbsp;ощущает сладости и&nbsp;остроты. Зато
+                    горький вкус он&nbsp;чувствует в&nbsp;100 раз сильнее
+                    человека. Поэтому ему так сложно давать горькие таблетки.
+                  </p>
+                </div>
+                <div class="long-block__item-image">
+                  <img src="./img/long-block1.webp" alt="" />
+                </div>
+              </div>
+
+              <div class="long-block__item">
+                <div class="long-block__item-text">
+                  <img src="./img/labels/label2.png" alt="" />
+                  <p class="long-block__item-title">
+                    Трёхмерно кот мыслит <br /><span class="violet"
+                      >лучше вас</span
+                    >
+                  </p>
+                  <p class="long-block__item-subtitle">
+                    Мозг вашего кота автоматически рассчитывает траектории
+                    прыжков с&nbsp;точностью до&nbsp;миллиметров. Человеку для
+                    этого нужна сложная математика и&nbsp;годы практики.
+                  </p>
+                </div>
+                <div class="long-block__item-image">
+                  <img src="./img/long-block2.webp" alt="" />
+                </div>
+              </div>
+
+              <div class="long-block__item">
+                <div class="long-block__item-text">
+                  <img src="./img/labels/label3.png" alt="" />
+                  <p class="long-block__item-title">
+                    Кот&nbsp;&mdash; мастер <br /><span class="violet"
+                      >манипуляций</span
+                    >
+                  </p>
+                  <p class="long-block__item-subtitle">
+                    Кот использует социальную референцию: он&nbsp;наблюдает
+                    за&nbsp;вашими действиями, чтобы менять своё поведение
+                    и&nbsp;добиваться желаемого.
+                  </p>
+                </div>
+                <div class="long-block__item-image">
+                  <img src="./img/long-block3.webp" alt="" />
+                </div>
+              </div>
+
+              <div class="long-block__item">
+                <div class="long-block__item-text">
+                  <img src="./img/labels/label4.png" alt="" />
+                  <p class="long-block__item-title">
+                    Он&nbsp;всегда <br />
+                    <span class="violet">остается котёнком</span>
+                  </p>
+                  <p class="long-block__item-subtitle">
+                    У&nbsp;кота есть детские повадки. Например, топтание
+                    лапками. Но&nbsp;ностальгию по&nbsp;детству
+                    он&nbsp;не&nbsp;испытывает: для него прошлое &mdash; это
+                    просто привычка.
+                  </p>
+                </div>
+                <div class="long-block__item-image">
+                  <img src="./img/long-block4.webp" alt="" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- привелегии -->
+
+      <section class="privelege-block">
+        <div class="container">
+          <div class="privelege-block__title block-title">
+            <p class="title">
+              Три шага, чтобы <br />
+              <span class="violet">порадовать кота</span>
+            </p>
+            <p class="subtitle">
+              И&nbsp;получить за&nbsp;это повышенный <b>кэшбэк&nbsp;+10%</b>
+            </p>
+          </div>
+          <div class="privelege-block__wrapper">
+            <!-- 1 -->
+            <div class="privelege-block__item">
+              <img src="./img/labels/label1.png" alt="" />
+              <div class="privelege-block-text">
+                <p class="privelege-block__title">
+                  Посетите <br />
+                  онлайн-магазин
+                </p>
+                <p class="privelege-block__subtitle">
+                  Зайдите на&nbsp;сайт зоомагазина &laquo;Четыре лапы&raquo;.
+                </p>
+              </div>
+            </div>
+            <!-- 2 -->
+            <div class="privelege-block__item">
+              <img src="./img/labels/label2.png" alt="" />
+              <div class="privelege-block-text">
+                <p class="privelege-block__title">
+                  Купите коту <br />
+                  много вкусняшек
+                </p>
+                <p class="privelege-block__subtitle">
+                  Оплатите покупку своими или заёмными средствами карты
+                  &laquo;Халва&raquo;.
+                </p>
+              </div>
+            </div>
+            <!-- 3 -->
+            <div class="privelege-block__item">
+              <img src="./img/labels/label3.png" alt="" />
+              <div class="privelege-block-text">
+                <p class="privelege-block__title">
+                  Получите кэшбэк <br />
+                  от&nbsp;Халвы
+                </p>
+                <p class="privelege-block__subtitle">
+                  <a href="https://hva.im/XJRELQ" target="_blank"
+                    >Примените промокод </a
+                  >к&nbsp;покупке и&nbsp;получите&nbsp;+10%&nbsp;кэшбэка.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="button__wrapper">
+            <a
+              href="https://4lapy.ru/"
+              target="_blank"
+              class="button"
+              data-action="news1"
+              >За&nbsp;котопокупками</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__wrapper">
+          <div class="footer__top">
+            <div class="footer__group">
+              <div class="footer__logo">
+                <a href="https://halvacard.ru/" target="_blank"
+                  ><svg
+                    width="111"
+                    height="22"
+                    viewBox="0 0 111 22"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M31.977 15.6869C29.2412 15.6869 27.0134 13.4229 27.0134 10.5927C27.0134 7.76261 29.2021 5.45809 31.9379 5.45809C34.6737 5.45809 36.9014 7.72218 36.9014 10.5523C36.9014 13.3824 34.6737 15.6869 31.977 15.6869ZM31.977 0C26.349 0 21.7373 4.73034 21.7373 10.5523C21.7373 16.3743 26.2709 21.1046 31.8988 21.145C34.9082 21.145 37.8003 19.7704 39.7154 17.385C39.051 18.6788 38.0739 19.7704 36.9405 20.4577V20.9833H42.0994V10.5119C42.0994 4.73034 37.5658 0.0404303 31.977 0ZM80.9478 15.8082H74.2256V12.3717H80.8306C81.6513 12.3717 82.6284 13.1803 82.6284 14.0697C82.5893 14.7571 82.0812 15.8082 80.9478 15.8082ZM74.2256 5.37723H79.8535C80.4788 5.37723 81.4559 6.02411 81.4559 7.0753C81.4559 7.92434 80.7915 8.8138 79.6581 8.8138H74.1865L74.2256 5.37723ZM85.5205 9.94585C86.7321 8.0052 86.8494 5.37723 85.755 3.43657C84.6216 1.45549 82.5893 0.242582 80.3616 0.202151H69.0666V20.9833H81.6904C85.6378 20.9833 87.8655 17.5872 87.8655 14.7571C87.8655 12.0078 86.3413 10.6332 85.5205 9.94585ZM63.9468 7.84347C65.6273 12.5738 65.7446 16.8594 65.7446 20.9833H60.5075C60.5075 17.668 60.3902 14.6358 59.7258 11.8865C58.8269 8.20735 57.1464 5.53895 55.583 5.53895C54.0197 5.53895 52.3392 8.20735 51.4403 11.8865C50.7758 14.6358 50.6586 17.5872 50.6586 20.9833H45.4215C45.4215 17.2637 45.4997 12.5738 47.2193 7.84347C48.7826 3.43657 51.7529 0 55.6221 0C59.4913 0 62.3835 3.43657 63.9468 7.84347ZM14.5069 0.202151H19.744V2.38539C19.744 5.57938 18.3761 8.57122 15.953 10.5927C18.337 12.6142 19.744 15.6061 19.744 18.8001V20.9833H14.5069V18.2341C14.5069 15.4039 12.2792 13.1398 9.58247 13.1398C6.84667 13.1398 4.65803 15.4444 4.65803 18.2341V20.9833H-0.618164V18.8001C-0.618164 15.6061 0.749737 12.6142 3.17288 10.5927C0.78882 8.57122 -0.618164 5.57938 -0.618164 2.38539V0.202151H4.61894V2.95141C4.61894 5.78153 6.84667 8.04563 9.54339 8.04563C12.2792 8.04563 14.4678 5.7411 14.4678 2.95141L14.5069 0.202151ZM100.02 15.6869C97.2845 15.6869 95.0568 13.4229 95.0568 10.5927C95.0568 7.76261 97.2454 5.45809 99.9812 5.45809C102.717 5.45809 104.945 7.72218 104.945 10.5523C104.945 13.3824 102.717 15.6869 100.02 15.6869ZM110.182 10.5119C110.143 4.68991 105.57 -3.91598e-08 99.9421 0.0404302C94.3142 0.0808605 89.7806 4.8112 89.8197 10.6332C89.8587 16.4551 94.4314 21.145 100.059 21.1046C103.069 21.1046 105.883 19.6895 107.798 17.3446C107.133 18.6384 106.156 19.73 105.023 20.4173V20.9429H110.182V10.5119Z"
+                      fill="black"
+                    /></svg
+                ></a>
+              </div>
+
+              <div class="footer__contact">
+                <a href="tel:++78001007772"> 8&nbsp;800 100-777-2</a>
+                <span>Для физ.лиц</span>
+              </div>
+              <div class="footer__contact">
+                <a href="tel:++78001007772"> 8&nbsp;800 101-10-40</a>
+                <span>Для партнеров Халвы</span>
+              </div>
+            </div>
+
+            <div class="footer__social">
+              <div class="footer__socials">
+                <a
+                  href="https://t.me/halvacard_official"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><svg
+                    width="48"
+                    height="48"
+                    viewBox="0 0 48 48"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect width="48" height="48" fill="white"></rect>
+                    <path
+                      d="M22.5527 26.4459C22.2999 26.6729 22.3195 27.0747 22.5931 27.276L28.7324 31.793C29.4914 32.216 30.0261 31.9932 30.2309 31.0947L32.9473 18.366C33.1881 17.244 32.5423 16.8045 31.8029 17.0797L15.8356 23.1929C14.7459 23.6159 14.7624 24.2234 15.6504 24.4986L19.2629 25.6223C19.5611 25.715 19.8848 25.6731 20.1495 25.5075L29.2146 19.8352C29.6609 19.5397 30.0666 19.7032 29.7329 19.9987L22.5527 26.4459Z"
+                      fill="#000000"
+                    ></path></svg
+                ></a>
+
+                <a
+                  href="https://ok.ru/group/53179535065217"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><svg
+                    width="48"
+                    height="48"
+                    viewBox="0 0 48 48"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect width="48" height="48" fill="white"></rect>
+                    <path
+                      d="M23.7608 24.341C20.9358 24.341 18.5878 21.995 18.5878 19.219C18.5878 16.347 20.9358 14 23.7618 14C26.6838 14 28.9348 16.346 28.9348 19.219C28.9297 20.582 28.3837 21.8873 27.4167 22.848C26.4497 23.8086 25.1409 24.346 23.7778 24.342L23.7608 24.341ZM23.7608 17.017C22.5648 17.017 21.6548 18.022 21.6548 19.22C21.6548 20.416 22.5648 21.326 23.7618 21.326C25.0068 21.326 25.8688 20.416 25.8688 19.22C25.8698 18.021 25.0068 17.017 23.7608 17.017ZM25.8208 28.603L28.7438 31.428C29.3188 32.049 29.3188 32.959 28.7438 33.534C28.1218 34.155 27.1628 34.155 26.6838 33.534L23.7618 30.661L20.9358 33.534C20.6488 33.821 20.2648 33.964 19.8328 33.964C19.4978 33.964 19.1148 33.82 18.7788 33.534C18.2038 32.959 18.2038 32.049 18.7788 31.427L21.7488 28.602C20.6762 28.2844 19.6473 27.8346 18.6858 27.263C17.9668 26.88 17.8238 25.923 18.2068 25.204C18.6858 24.486 19.5478 24.295 20.3148 24.774C21.3534 25.4078 22.5466 25.7431 23.7633 25.7431C24.98 25.7431 26.1732 25.4078 27.2118 24.774C27.9788 24.295 28.8878 24.486 29.3188 25.204C29.7508 25.923 29.5578 26.879 28.8868 27.263C27.9778 27.838 26.9238 28.269 25.8218 28.604L25.8208 28.603Z"
+                      fill="#000000"
+                    ></path></svg
+                ></a>
+
+                <a
+                  href="https://vk.com/halvacard"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  ><svg
+                    width="48"
+                    height="48"
+                    viewBox="0 0 48 48"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <rect width="48" height="48" fill="white"></rect>
+                    <path
+                      d="M33.579 18.806C33.719 18.341 33.579 18 32.917 18H30.724C30.166 18 29.911 18.295 29.771 18.619C29.771 18.619 28.656 21.338 27.076 23.101C26.566 23.614 26.333 23.776 26.055 23.776C25.916 23.776 25.714 23.614 25.714 23.149V18.806C25.714 18.248 25.553 18 25.088 18H21.642C21.294 18 21.084 18.258 21.084 18.504C21.084 19.032 21.874 19.154 21.955 20.642V23.87C21.955 24.577 21.828 24.706 21.548 24.706C20.805 24.706 18.997 21.977 17.924 18.853C17.715 18.246 17.504 18.001 16.944 18.001H14.752C14.125 18.001 14 18.296 14 18.62C14 19.202 14.743 22.082 17.461 25.891C19.273 28.492 21.824 29.902 24.148 29.902C25.541 29.902 25.713 29.589 25.713 29.049V27.083C25.713 26.457 25.846 26.331 26.287 26.331C26.611 26.331 27.169 26.495 28.47 27.748C29.956 29.234 30.202 29.901 31.037 29.901H33.229C33.855 29.901 34.168 29.588 33.988 28.97C33.791 28.355 33.081 27.46 32.139 26.401C31.627 25.797 30.862 25.147 30.629 24.822C30.304 24.403 30.398 24.218 30.629 23.846C30.629 23.846 33.301 20.085 33.579 18.806Z"
+                      fill="#000000"
+                    ></path></svg
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer__bottom">
+            <div class="footer__bottom-text">
+              <p>
+                Один промокод можно применить только на&nbsp;одну покупку
+                в&nbsp;интернет-магазине &laquo;Четыре лапы&raquo;. Акция
+                действует с&nbsp;момента получения уведомления до
+                <span class="d4"></span> включительно. В&nbsp;акции могут
+                принять участие все клиенты, получившие это уведомление
+                в&nbsp;банковском приложении или через SMS/email-информирование
+                от&nbsp;банка. В&nbsp;акции не&nbsp;учитываются покупки,
+                оплаченные через Систему быстрых платежей, сервис оплаты покупок
+                частями и&nbsp;с&nbsp;помощью QR-кодов. <br /><br />
+                ПАО &laquo;Совкомбанк&raquo; использует cookie (файлы
+                с&nbsp;данными о&nbsp;прошлых посещениях сайта) для
+                персонализации сервисов и&nbsp;удобства
+                пользователей&nbsp;&mdash; ознакомьтесь с&nbsp;Политикой
+                обработки файлов cookie. Вы&nbsp;можете запретить сохранение
+                cookie в&nbsp;настройках своего браузера.
+              </p>
+              <p>
+                <b>У&nbsp;вас ещё нет приложения?</b> <br /><br />Установите его
+                или обновите до&nbsp;последней версии по&nbsp;одной
+                из&nbsp;ссылок:
+              </p>
+            </div>
+
+            <div class="footer__markets">
+              <a href="https://pwa.sovcombank.ru/" target="_blank"
+                ><svg
+                  width="48"
+                  height="48"
+                  viewBox="0 0 48 48"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect width="48" height="48" rx="12" fill="#1A1A1A" />
+                  <path
+                    d="M31.8769 24.9156C31.8911 23.8118 32.1852 22.7294 32.7316 21.7693C33.2781 20.8091 34.0592 20.0025 35.0023 19.4243C34.4032 18.571 33.6128 17.8688 32.6939 17.3734C31.775 16.8781 30.753 16.6032 29.7089 16.5706C27.4818 16.3375 25.3226 17.8995 24.1877 17.8995C23.0309 17.8995 21.2835 16.5937 19.4019 16.6323C18.1848 16.6716 16.9986 17.0245 15.959 17.6568C14.9193 18.289 14.0617 19.179 13.4695 20.2401C10.9045 24.6686 12.8178 31.1771 15.2748 34.7567C16.5042 36.5096 17.9409 38.4676 19.8208 38.3982C21.6605 38.3221 22.3475 37.2284 24.5681 37.2284C26.7681 37.2284 27.4127 38.3982 29.3308 38.354C31.3048 38.3221 32.5485 36.5934 33.7347 34.8239C34.618 33.5749 35.2977 32.1945 35.7486 30.7338C34.6017 30.2501 33.623 29.4405 32.9345 28.4059C32.246 27.3712 31.8782 26.1574 31.8769 24.9156Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M28.2546 14.2164C29.3309 12.928 29.8611 11.2719 29.7327 9.59985C28.0884 9.77208 26.5694 10.5558 25.4786 11.7948C24.9452 12.4001 24.5367 13.1043 24.2765 13.8671C24.0162 14.6299 23.9092 15.4364 23.9617 16.2405C24.7842 16.2489 25.5979 16.0711 26.3415 15.7205C27.0851 15.3699 27.7392 14.8557 28.2546 14.2164Z"
+                    fill="white"
+                  />
+                </svg>
+              </a>
+              <a href="https://pwa.sovcombank.ru/" target="_blank"
+                ><svg
+                  width="48"
+                  height="48"
+                  viewBox="0 0 48 48"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect width="48" height="48" rx="12" fill="#1A1A1A" />
+                  <path
+                    d="M12.0322 10.5322C11.676 10.9533 11.4943 11.4946 11.5242 12.0453V35.9526C11.4874 36.5042 11.67 37.048 12.0322 37.4657L12.1078 37.5521L25.4989 24.1611V23.8368L12.1078 10.4565L12.0322 10.5322Z"
+                    fill="url(#paint0_linear_2002_3899)"
+                  />
+                  <path
+                    d="M29.9308 28.6247L25.4995 24.161V23.8367L29.9308 19.373L30.0281 19.4379L35.3348 22.4425C36.8479 23.2963 36.8479 24.7014 35.3348 25.566L30.0497 28.5706L29.9308 28.6247Z"
+                    fill="url(#paint1_linear_2002_3899)"
+                  />
+                  <path
+                    d="M30.0599 28.5597L25.499 23.9988L12.0322 37.4655C12.3376 37.7374 12.7285 37.8938 13.1372 37.9076C13.5458 37.9214 13.9464 37.7918 14.2695 37.5412L30.0599 28.5597Z"
+                    fill="url(#paint2_linear_2002_3899)"
+                  />
+                  <path
+                    d="M30.0599 19.4377L14.2695 10.467C13.9485 10.213 13.5482 10.0802 13.139 10.092C12.7299 10.1039 12.3379 10.2596 12.0322 10.5319L25.499 23.9986L30.0599 19.4377Z"
+                    fill="url(#paint3_linear_2002_3899)"
+                  />
+                  <path
+                    opacity="0.2"
+                    d="M29.9302 28.4624L14.2695 37.379C13.9581 37.6139 13.5787 37.7411 13.1887 37.7411C12.7986 37.7411 12.4192 37.6139 12.1079 37.379L12.0322 37.4546L12.1079 37.5411C12.4192 37.7761 12.7986 37.9032 13.1887 37.9032C13.5787 37.9032 13.9581 37.7761 14.2695 37.5411L30.0599 28.5597L29.9302 28.4624Z"
+                    fill="black"
+                  />
+                  <path
+                    opacity="0.12"
+                    d="M12.032 37.3145C11.6849 36.8858 11.5148 36.3406 11.5565 35.7905V35.9526C11.5197 36.5043 11.7023 37.0481 12.0645 37.4658L12.1401 37.3901L12.032 37.3145Z"
+                    fill="black"
+                  />
+                  <path
+                    opacity="0.12"
+                    d="M35.3342 25.4038L29.9302 28.4625L30.0274 28.5597L35.3342 25.5551C35.6474 25.4227 35.9191 25.2082 36.1208 24.9343C36.3224 24.6604 36.4464 24.3372 36.4798 23.9988C36.4122 24.3063 36.2734 24.5937 36.0744 24.8378C35.8754 25.0818 35.6218 25.2757 35.3342 25.4038Z"
+                    fill="black"
+                  />
+                  <path
+                    opacity="0.25"
+                    d="M14.2701 10.6183L35.3349 22.5935C35.6225 22.7216 35.8761 22.9155 36.0751 23.1595C36.2741 23.4036 36.413 23.691 36.4805 23.9985C36.4471 23.6601 36.3231 23.3369 36.1215 23.063C35.9199 22.7891 35.6481 22.5746 35.3349 22.4422L14.2701 10.4669C12.7678 9.60231 11.5249 10.3156 11.5249 12.0449V12.207C11.5573 10.4778 12.7678 9.76443 14.2701 10.6183Z"
+                    fill="white"
+                  />
+                  <defs>
+                    <linearGradient
+                      id="paint0_linear_2002_3899"
+                      x1="24.31"
+                      y1="11.7967"
+                      x2="6.17423"
+                      y2="29.9325"
+                      gradientUnits="userSpaceOnUse"
+                    >
+                      <stop stop-color="#00A0FF" />
+                      <stop offset="0.01" stop-color="#00A1FF" />
+                      <stop offset="0.26" stop-color="#00BEFF" />
+                      <stop offset="0.51" stop-color="#00D2FF" />
+                      <stop offset="0.76" stop-color="#00DFFF" />
+                      <stop offset="1" stop-color="#00E3FF" />
+                    </linearGradient>
+                    <linearGradient
+                      id="paint1_linear_2002_3899"
+                      x1="37.3126"
+                      y1="23.9989"
+                      x2="11.1681"
+                      y2="23.9989"
+                      gradientUnits="userSpaceOnUse"
+                    >
+                      <stop stop-color="#FFE000" />
+                      <stop offset="0.41" stop-color="#FFBD00" />
+                      <stop offset="0.78" stop-color="#FFA500" />
+                      <stop offset="1" stop-color="#FF9C00" />
+                    </linearGradient>
+                    <linearGradient
+                      id="paint2_linear_2002_3899"
+                      x1="27.5849"
+                      y1="26.4846"
+                      x2="2.98594"
+                      y2="51.0728"
+                      gradientUnits="userSpaceOnUse"
+                    >
+                      <stop stop-color="#FF3A44" />
+                      <stop offset="1" stop-color="#C31162" />
+                    </linearGradient>
+                    <linearGradient
+                      id="paint3_linear_2002_3899"
+                      x1="8.63852"
+                      y1="2.57722"
+                      x2="19.6194"
+                      y2="13.5581"
+                      gradientUnits="userSpaceOnUse"
+                    >
+                      <stop stop-color="#32A071" />
+                      <stop offset="0.07" stop-color="#2DA771" />
+                      <stop offset="0.48" stop-color="#15CF74" />
+                      <stop offset="0.8" stop-color="#06E775" />
+                      <stop offset="1" stop-color="#00F076" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+              </a>
+              <a href="https://pwa.sovcombank.ru/" target="_blank"
+                ><svg
+                  width="48"
+                  height="48"
+                  viewBox="0 0 48 48"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <rect width="48" height="48" rx="12" fill="#1A1A1A" />
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M30.2969 9.65015H17.7031C11.7552 9.65015 9.60059 11.8276 9.60059 17.7247V30.2751C9.60059 36.2026 11.7855 38.3497 17.7031 38.3497H30.2969C36.2449 38.3497 38.3995 36.1723 38.3995 30.2751V17.7247C38.4298 11.8276 36.2449 9.65015 30.2969 9.65015Z"
+                    fill="#C8102E"
+                  />
+                  <path
+                    d="M15.3033 24.0156H16.062V27.7656H15.3033V26.2535H13.5736V27.7656H12.8149V24.0156H13.5736V25.5277H15.3033V24.0156ZM19.6126 26.1628C19.6126 26.7676 19.3091 27.1003 18.7629 27.1003C18.2166 27.1003 17.9132 26.7676 17.9132 26.1326V24.0156H17.1545V26.1628C17.1545 27.2213 17.7311 27.8261 18.7629 27.8261C19.7946 27.8261 20.4016 27.2213 20.4016 26.1326V24.0156H19.6429V26.1628H19.6126ZM28.4434 26.5862L27.5937 24.0156H26.9564L26.1067 26.5862L25.2874 24.0156H24.468L25.7729 27.7656H26.4102L27.2599 25.2858L28.1096 27.7656H28.7469L30.0518 24.0156H29.2628L28.4434 26.5862ZM31.4477 26.1628H32.8437V25.4672H31.4477V24.7112H33.4809V24.0156H30.7194V27.7656H33.572V27.0701H31.4781V26.1628H31.4477ZM34.452 27.7656H35.2107V24.0156H34.452V27.7656ZM21.8885 26.9793L21.5547 27.7656H20.7657L22.4044 24.0156H23.0721L24.7108 27.7656H23.9218L23.588 26.9793H21.8885ZM22.1617 26.314H23.3148L22.7382 24.9834L22.1617 26.314Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M24.013 19.237C21.3729 19.237 19.2183 17.0898 19.2183 14.4587H19.8859C19.8859 16.7269 21.737 18.5716 24.013 18.5716C26.289 18.5716 28.1401 16.7269 28.1401 14.4587H28.8077C28.8077 17.0898 26.6531 19.237 24.013 19.237Z"
+                    fill="white"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer__disclamer">
+          <p>
+            Оценивайте свои финансовые возможности и&nbsp;риски. Изучите все
+            условия кредита в&nbsp;разделе
+            <a href="https://sovcombank.ru/all-cards" target="_blank">Карты</a>
+            &mdash;
+            <a href="https://sovcombank.ru/cards/rassrochki" target="_blank"
+              >Карты рассрочки</a
+            >
+            &mdash;
+            <a
+              href="https://sovcombank.ru/cards/rassrochki/halva"
+              target="_blank"
+              >Карта рассрочки &laquo;Халва&raquo;</a
+            >&nbsp;&mdash; Тарифы на&nbsp;сайте банка
+            <a href="https://sovcombank.ru/" target="_blank">sovcombank.ru</a>
+          </p>
+        </div>
+        <div class="footer__coopyright">
+          <span id="footer-year">1990</span>&nbsp;&copy; ПАО
+          &laquo;Совкомбанк&raquo;. г. Кострома, пр. Текстильщиков.46,
+          Генеральная лицензия ЦБ&nbsp;РФ &#8470; 963 от&nbsp;05.12.2014, ОГРН
+          1144400000425
+        </div>
+      </div>
+    </footer>
+    <script src="./js/pako.min.js"></script>
+    <script src="./js/params.js"></script>
+    <script src="./js/sliders.js"></script>
+    <script src="./js/index.js"></script>
+  </body>
+</html>

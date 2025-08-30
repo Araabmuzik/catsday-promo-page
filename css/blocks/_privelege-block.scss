@@ -1,0 +1,112 @@
+// блок с привелегиями
+
+.privelege-block {
+  background-color: var(--green-color);
+
+  .privelege-block__title {
+    @include tablet-s {
+      text-align: left;
+    }
+
+    .title {
+      font-family: "Montserrat-ExtraBold";
+    }
+
+    .subtitle {
+      @include tablet-s {
+        margin-left: 0;
+      }
+    }
+  }
+
+  .privelege-block__wrapper {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 20px 0;
+    padding-top: 40px;
+
+    @include tablet-l {
+      grid-template-columns: repeat(3, 1fr);
+      align-items: center;
+    }
+
+    .privelege-block__item {
+      border-radius: var(--border20);
+      outline: 2px dashed var(--black-color);
+      padding: 25px;
+      background-color: var(--white-color);
+      display: flex;
+      gap: 16px;
+
+      @include tablet-l {
+        border-radius: var(--border32);
+        padding: 32px;
+      }
+
+      @include desktop {
+        min-height: 191px;
+      }
+
+      &:nth-child(2) {
+        position: relative;
+        z-index: 3;
+
+        &::before {
+          display: none;
+          content: "";
+          position: absolute;
+          background-image: url(../img/cat.png);
+          background-repeat: no-repeat;
+          background-size: contain;
+          width: 250px;
+          height: 199px;
+          z-index: -2;
+          top: -178px;
+          left: calc(50% - 125px);
+
+          @include tablet-l {
+            display: block;
+          }
+        }
+      }
+
+      img {
+        margin-top: 3px;
+        width: 52px;
+        height: 44px;
+
+        @include tablet-s {
+          width: 101px;
+          height: 79px;
+        }
+      }
+
+      .privelege-block-text {
+        .privelege-block__title {
+          font-family: "Montserrat-SemiBold";
+          font-size: var(--fz18);
+          line-height: var(--lh28);
+        }
+
+        .privelege-block__subtitle {
+          padding-top: 8px;
+          font-family: "Roboto-Regular";
+          font-size: var(--fz14);
+        }
+      }
+    }
+    .privelege-block__item--selected {
+      background-color: var(--primary-color);
+
+      @include tablet-s {
+        height: 260px;
+      }
+    }
+  }
+
+  .button {
+    background-color: var(--violet-color);
+  }
+}

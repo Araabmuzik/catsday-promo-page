@@ -1,0 +1,208 @@
+.banner.banner--float {
+  padding-bottom: 0;
+  background: url(../img/bg.webp) var(--black-color) no-repeat;
+  background-size: cover;
+
+  .container {
+    .banner__wrapper {
+      padding-top: 50px;
+      padding-bottom: 50px;
+      border-radius: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      padding-left: 0;
+      padding-right: 0;
+
+      @include tablet-s {
+        flex-direction: row;
+        padding-top: 60px;
+        padding-bottom: 60px;
+        text-align: left;
+        padding-left: 52px;
+        padding-right: 52px;
+        align-items: center;
+      }
+
+      .banner__title {
+        max-width: 840px;
+        text-align: center;
+        color: var(--white-color);
+
+        @include tablet-s {
+          margin-left: 0;
+          text-align: left;
+        }
+
+        .title {
+          font-family: "Montserrat-ExtraBold", sans-serif;
+          font-size: var(--fz24-50);
+          line-height: var(--lh32-55);
+          max-width: 328px;
+          position: relative;
+          margin: 0 auto;
+
+          @include tablet-s {
+            margin-left: 0;
+          }
+
+          &::after {
+            content: "";
+            background-image: url(../img/uhi.png);
+            background-repeat: no-repeat;
+            background-size: contain;
+            width: 16px;
+            height: 10px;
+            position: absolute;
+            bottom: 22px;
+            left: 199px;
+
+            @include mobile {
+              display: none;
+            }
+
+            @include laptop-l {
+              display: block;
+              width: 26px;
+              height: 13px;
+              top: 113px;
+              left: 80px;
+            }
+          }
+        }
+
+        .subtitle {
+          max-width: 328px;
+
+          @include tablet-s {
+            margin-left: 0;
+          }
+        }
+      }
+
+      .button__wrapper {
+        padding-bottom: 0;
+
+        @include tablet-s {
+          justify-content: flex-start;
+        }
+      }
+
+      .banner__image {
+        position: relative;
+        width: 320px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        img {
+          width: 320px;
+          display: inline-block;
+
+          @include tablet-l {
+            width: 470px;
+          }
+
+          @include laptop-l {
+            width: 640px;
+          }
+        }
+
+        .absolute {
+          display: inline-block;
+          position: absolute;
+          width: 42px;
+          height: 22px;
+
+          @include laptop-l {
+            width: 84px;
+            height: 45px;
+          }
+
+          .blinking-eyes {
+            position: relative;
+            width: 42px;
+            height: 22px;
+
+            @include laptop-l {
+              width: 84px;
+              height: 45px;
+            }
+
+            .eye {
+              position: absolute;
+              width: 100%;
+              height: 100%;
+              top: 0;
+              left: 0;
+              animation-duration: 4s;
+              animation-timing-function: step-end;
+              animation-iteration-count: infinite;
+            }
+            .eye1 {
+              animation-delay: 0s;
+            }
+
+            .eye2 {
+              animation-delay: 3.1s;
+            }
+            .eye3 {
+              animation-delay: 0.8s;
+            }
+            .eye4 {
+              animation-delay: 1.4s;
+            }
+
+            .opened {
+              z-index: 2;
+              animation-name: blink-open;
+            }
+            .closed {
+              opacity: 0;
+              animation-name: blink-closed;
+              z-index: 1;
+            }
+          }
+        }
+
+        .absolute--top {
+          top: 0;
+          left: 0;
+
+          @include laptop-l {
+            left: -190px;
+          }
+        }
+
+        .absolute--middle {
+          top: 43%;
+          left: 58%;
+          transform: scaleX(-1);
+
+          @include laptop-l {
+            top: 45%;
+            left: 66%;
+          }
+        }
+
+        .absolute--left {
+          bottom: 0;
+          left: 90px;
+          transform: scaleX(-1);
+          @include tablet-l {
+            left: -230px;
+          }
+        }
+        .absolute--right {
+          top: -20px;
+          right: 0;
+
+          @include laptop-l {
+            right: -70px;
+          }
+        }
+      }
+    }
+  }
+}

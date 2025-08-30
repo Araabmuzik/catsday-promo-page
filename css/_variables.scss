@@ -1,0 +1,51 @@
+// переменные
+
+:root {
+  // размеры шрифтов
+  --fz18-22: clamp(1.125rem, 0.92rem + 0.61vw, 1.375rem);
+  --fz28-46: clamp(1.75rem, 0.83rem + 2.73vw, 2.875rem);
+  --fz22-32: clamp(1.375rem, 0.864rem + 1.52vw, 2rem);
+  --fz10-14: clamp(0.625rem, 0.42rem + 0.61vw, 0.875rem);
+  --fz14-18: clamp(0.875rem, 0.67rem + 0.61vw, 1.125rem);
+  --fz22-24: clamp(1.375rem, 1.273rem + 0.3vw, 1.5rem);
+  --fz14-16: clamp(0.875rem, 0.773rem + 0.3vw, 1rem);
+  --fz24-50: clamp(1.5rem, 0.17rem + 3.94vw, 3.125rem);
+  --fz22-40: clamp(1.375rem, 0.455rem + 2.73vw, 2.5rem);
+  --fz14: 14px;
+  --fz16: 16px;
+  --fz18: 18px;
+  --fz22: 22px;
+  --fz24: 24px;
+  --fz40: 40px;
+
+  //   межстрочные интервалы
+  --lh36-58: clamp(2.25rem, 1.125rem + 3.33vw, 3.625rem);
+  --lh28-42: clamp(1.75rem, 1.034rem + 2.12vw, 2.625rem);
+  --lh12-20: clamp(0.75rem, 0.341rem + 1.21vw, 1.25rem);
+  --lh28-32: clamp(1.75rem, 1.545rem + 0.61vw, 2rem);
+  --lh20-24: clamp(1.25rem, 1.045rem + 0.61vw, 1.5rem);
+  --lh32-55: clamp(2rem, 0.824rem + 3.48vw, 3.438rem);
+  --lh28-48: clamp(1.75rem, 0.727rem + 3.03vw, 3rem);
+  --lh20: 20px;
+  --lh24: 24px;
+  --lh28: 28px;
+  --lh32: 32px;
+
+  // цвета
+  --black-color: #000;
+  --white-color: #fff;
+  --primary-color: #f6f1fe;
+  --secondary-color: #f8f8f8;
+  --gray-text: #7a7b81;
+  --green-color: #19cf6d;
+  --red-label-text: #fff1f5;
+  --red-label: #ff4e50;
+  --violet-color: #c506ff;
+  --green-color: #cdf603;
+
+  --swiper-pagination-color: #000;
+
+  // border-radius
+  --border20: 20px;
+  --border32: 32px;
+}

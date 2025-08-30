@@ -1,0 +1,28 @@
+// хедер
+
+.header {
+  padding: 22px 0;
+
+  @include tablet-s {
+    padding: 28px 0;
+  }
+
+  .header__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    a {
+      height: 22px;
+    }
+  }
+
+  .header__phone {
+    a {
+      color: var(--black-color);
+      text-decoration: none;
+      font-family: "Montserrat-SemiBold";
+      font-size: var(--fz18-22);
+    }
+  }
+}
